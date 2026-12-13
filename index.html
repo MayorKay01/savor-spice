@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Experience exceptional dining at Savor & Spice. Explore our delicious menu, discover signature dishes and make your next meal memorable."
+    />
+
+    <meta
+      name="keywords"
+      content="restaurant, dining, food menu, food ordering, Savor and Spice"
+    />
+
+    <meta name="author" content="Savor & Spice" />
+
+    <meta
+      property="og:title"
+      content="Savor & Spice | An Experience Worth Savoring"
+    />
+
+    <meta
+      property="og:description"
+      content="Discover exceptional dining, delicious dishes and unforgettable flavours."
+    />
+
+    <meta property="og:type" content="website" />
+
+    <meta name="robots" content="index, follow" />
+
+    <meta name="theme-color" content="#171714" />
+    <title>Savor & Spice | An Experience Worth Savoring</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">SAVOR <span>&</span> SPICE</a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#menu" class="nav-button">Explore Menu</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content container">
+          <p class="eyebrow">A TASTE OF SOMETHING SPECIAL</p>
+
+          <h1>
+            Where Every Bite<br />
+            Tells a <span>Story.</span>
+          </h1>
+
+          <p class="hero-description">
+            Discover a world of unforgettable flavours, carefully crafted dishes
+            and extraordinary dining.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="primary-button">Explore Our Menu</a>
+            <a href="#about" class="text-button">Discover Our Story</a>
+          </div>
+        </div>
+
+        <div class="hero-bottom container">
+          <span>FRESH INGREDIENTS. TIMELESS FLAVOUR.</span>
+          <span>EST. 2026</span>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="about section-padding" id="about">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900"
+              alt="Elegant restaurant dining experience"
+              loading="lazy"
+            />
+            <div class="image-caption">THE ART OF GOOD FOOD</div>
+          </div>
+
+          <div class="about-content">
+            <p class="eyebrow">OUR PHILOSOPHY</p>
+
+            <h2>Good food.<br /><span>Beautiful moments.</span></h2>
+
+            <p>
+              At Savor & Spice, we believe dining should be more than just a
+              meal. It should be an experience worth remembering.
+            </p>
+
+            <p>
+              From carefully selected ingredients to thoughtfully prepared
+              dishes, every detail is designed to make every visit special.
+            </p>
+
+            <a href="#menu" class="text-button dark-text">
+              Discover Our Menu →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section class="menu-section section-padding" id="menu">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">MADE WITH PASSION</p>
+            <h2>Explore Our <span>Menu</span></h2>
+            <p>A selection of flavours made to delight your senses.</p>
+          </div>
+
+          <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="main">Main Course</button>
+            <button class="filter-btn" data-filter="starter">Starters</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+          </div>
+
+          <div class="menu-grid">
+            <article class="menu-card" data-category="main">
+              <img
+                src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700"
+                alt="Fresh gourmet salad"
+                loading="lazy"
+              />
+              <div class="menu-card-content">
+                <div class="menu-card-title">
+                  <h3>Garden Fresh Bowl</h3>
+                  <span>₦8,500</span>
+                </div>
+                <p>
+                  A refreshing mix of fresh vegetables and flavourful dressing.
+                </p>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="main">
+              <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                alt="Delicious prepared meal"
+                loading="lazy"
+              />
+              <div class="menu-card-content">
+                <div class="menu-card-title">
+                  <h3>Signature Special</h3>
+                  <span>₦12,000</span>
+                </div>
+                <p>A beautifully prepared house favourite.</p>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="starter">
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Freshly prepared restaurant pizza"
+                loading="lazy"
+              />
+              <div class="menu-card-content">
+                <div class="menu-card-title">
+                  <h3>Chef's Starter</h3>
+                  <span>₦5,500</span>
+                </div>
+                <p>A delightful beginning to a memorable meal.</p>
+              </div>
+            </article>
+
+            <article class="menu-card" data-category="dessert">
+              <img
+                src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=700"
+                alt="Delicious dessert"
+                loading="lazy"
+              />
+              <div class="menu-card-content">
+                <div class="menu-card-title">
+                  <h3>Sweet Indulgence</h3>
+                  <span>₦6,000</span>
+                </div>
+                <p>A sweet finish for every special occasion.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="gallery-section section-padding" id="gallery">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">A FEAST FOR THE EYES</p>
+            <h2>Our <span>Gallery</span></h2>
+            <p>Take a glimpse into our world of flavour.</p>
+          </div>
+
+          <div class="gallery-grid">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+              alt="Restaurant interior"
+              loading="lazy"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"
+              alt="Beautifully prepared food"
+              loading="lazy"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+              alt="Freshly prepared restaurant pizza"
+              loading="lazy"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800"
+              alt="Fine dining table"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact-section section-padding" id="contact">
+        <div class="container contact-content">
+          <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+          <h2>Let's Make Your<br /><span>Next Meal Special.</span></h2>
+          <p>Have a question or want to place an order? Get in touch.</p>
+
+          <button
+            class="primary-button"
+            id="whatsapp-order"
+            type="button"
+            disabled
+            aria-describedby="contact-note"
+          >
+            Order on WhatsApp
+          </button>
+
+          <p class="contact-note" id="contact-note">
+            WhatsApp ordering will be available once a contact number is added.
+            Restaurant address and opening hours are also to be added.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <a href="#home" class="logo">SAVOR <span>&</span> SPICE</a>
+        <p>Good food. Beautiful moments.</p>
+        <p class="copyright">© 2026 Savor &amp; Spice. Portfolio demonstration.</p>
+      </div>
+    </footer>
+  </body>
+</html>
